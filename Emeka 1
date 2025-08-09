@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X tv</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tiktok-container">
+        <div class="video-feed">
+            <!-- Video Player 1 -->
+            <div class="video-item">
+                <video src="video1.mp4" controls loop>
+</video>
+                <div class="video-info">
+                    <p class="username">@user123</p>
+                    <p class="description">This is a cool video!</p>
+                </div>
+                <div class="sidebar">
+                    <button class="like-button">❤️</button>
+                    <button class="comment-button">💬</button>
+                    <button class="share-button">🔗</button>
+                </div>
+            </div>
+
+            <!-- Video Player 2 (and so on) -->
+            <div class="video-item">
+                <video src="video2.mp4" controls loop>
+</video>
+                <div class="video-info">
+                    <p class="username">@anotheruser</p>
+                    <p class="description">Check out this dance!</p>
+                </div>
+                <div class="sidebar">
+                    <button class="like-button">❤️</button>
+                    <button class="comment-button">💬</button>
+                    <button class="share-button">🔗</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="navigation-bar">
+            <button>🏠 Home</button>
+            <button>🔍 Discover</button>
+            <button>➕ Upload</button>
+            <button>✉️ Inbox</button>
+            <button>👤 Profile</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
